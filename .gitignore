@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+challenge_color_848x480.mp4
+/models
+.env
